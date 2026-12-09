@@ -15,7 +15,7 @@ docker-compose up -d --build
 ```
 The tables are created automatically from `resources/db-migrations/init.sql` (with 2 example questions).
 
-2. Create venv and install requirements:
+2. Create venv and install requirements (Python 3.11):
 ```
 python3 -m venv venv
 source venv/bin/activate (mac / linux)  /  venv\Scripts\activate (windows)
